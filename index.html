@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple sistema</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon"
+        href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/500px-Apple_logo_black.svg.png"
+        type="image/x-icon">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="toast"></div>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="./index.html" class="logobox" role="link">
+                <p class="logo" role="doc-over">Logo</p>
+            </a>
+            <ul class="linkbox-active">
+                <li class="linkbox-item"><a href="" class="linkbox-link">Home</a></li>
+                <li class="linkbox-item"><a href="" class="linkbox-link">About</a></li>
+                <li class="linkbox-item"><a href="" class="linkbox-link">Products</a></li>
+                <li class="linkbox-item"><a href="" class="linkbox-link">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main class="main" role="section"  data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+        <div class="filter container">
+            <section class="search-section">
+                <input type="text" class="search" placeholder="search product">
+                <button class="search-btn">Search</button>
+            </section>
+
+            <div class="btnbox-search">
+                <button class="toPrice">expensive</button>
+                <button class="a-to-z">average</button>
+            </div>
+        </div>
+        <section class="products container"></section>
+
+        <aside class="notif">
+            <p>Sacccasafully saved</p>
+        </aside>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="./main.js"></script>
+</body>
+
+</html>
+
